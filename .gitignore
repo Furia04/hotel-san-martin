@@ -1,0 +1,15 @@
+# System & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+
+# Environment & secrets
+.env
+.env.*
+
+# Dependencies
+node_modules/
+
+# Raw reference copies (clean versions live in assets/images/)
+descarga*.png
