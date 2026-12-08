@@ -1,0 +1,671 @@
+/* ==========================================================================
+   Hotel San Martín — Guía Digital del Huésped (Estilos específicos)
+   Hereda todos los tokens tipográficos y cromáticos de css/styles.css
+   ========================================================================== */
+
+.guide-page {
+  background-color: var(--bg-ivory);
+}
+
+/* Header fijo compacto */
+.guide-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(247, 243, 236, 0.96);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-subtle);
+  padding: 0.85rem 0;
+}
+
+.guide-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.65rem;
+}
+
+.guide-back-link {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  white-space: nowrap;
+  transition: color 180ms ease;
+}
+
+.guide-back-link:hover {
+  color: var(--accent-terracotta);
+}
+
+.guide-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  line-height: 1.05;
+}
+
+.guide-brand .brand-name {
+  font-size: clamp(1.1rem, 3.6vw, 1.35rem);
+  white-space: nowrap;
+}
+
+.guide-header-wa {
+  padding: 0.52rem 0.85rem;
+  font-size: 0.68rem;
+  letter-spacing: 0.1em;
+  white-space: nowrap;
+}
+
+/* Portada editorial compacta */
+.guide-hero {
+  padding: clamp(3rem, 6vw, 4.75rem) 0 2.5rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guide-hero-inner {
+  max-width: 780px;
+  text-align: center;
+}
+
+.guide-title {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.2vw, 3.85rem);
+  font-weight: 400;
+  line-height: 1.06;
+}
+
+.guide-title em {
+  font-style: italic;
+}
+
+.guide-lead {
+  margin: 1.25rem auto 0;
+  max-width: 620px;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: var(--text-muted);
+}
+
+.guide-quick-strip {
+  margin-top: 1.75rem;
+  display: inline-flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.65rem 1.5rem;
+  padding: 0.85rem 1.35rem;
+  background-color: var(--bg-linen);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  font-size: 0.84rem;
+  color: var(--text-primary);
+}
+
+/* Índice visual de 10 accesos rápidos */
+.guide-index-section {
+  padding: 2.5rem 0 1.25rem;
+}
+
+.guide-index-label {
+  margin: 0 0 1.25rem;
+  text-align: center;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-ochre);
+}
+
+.guide-icon-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.guide-tile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 1.2rem 0.75rem;
+  background-color: var(--bg-linen);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  text-align: center;
+  transition:
+    transform 200ms var(--ease-editorial),
+    border-color 200ms ease,
+    background-color 200ms ease;
+}
+
+.guide-tile:hover {
+  transform: translateY(-2px);
+  border-color: var(--accent-terracotta);
+}
+
+.guide-tile-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: var(--bg-ivory);
+  border: 1px solid rgba(184, 83, 52, 0.28);
+  color: var(--accent-terracotta);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.guide-tile:hover .guide-tile-icon {
+  background-color: var(--accent-terracotta);
+  color: #ffffff;
+}
+
+.guide-tile-name {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+/* Módulos apilados */
+.guide-modules {
+  max-width: 920px;
+  padding: 1.5rem 0 4.5rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+.guide-card {
+  background-color: var(--bg-linen);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 4vw, 2.5rem);
+  scroll-margin-top: 5.5rem;
+}
+
+.guide-card-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.1rem;
+  margin-bottom: 1.35rem;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.guide-num {
+  display: block;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-size: 1.05rem;
+  color: var(--accent-ochre);
+  margin-bottom: 0.15rem;
+}
+
+.guide-card-head h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.35rem);
+  font-weight: 400;
+  line-height: 1.12;
+}
+
+.back-top-link {
+  flex-shrink: 0;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color 180ms ease;
+}
+
+.back-top-link:hover {
+  color: var(--accent-terracotta);
+}
+
+.guide-action-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+/* Wi-Fi Box */
+.wifi-box {
+  display: grid;
+  gap: 1rem;
+  padding: 1.35rem 1.5rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.wifi-row {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.wifi-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-ochre);
+}
+
+.wifi-value {
+  font-family: var(--font-sans);
+  font-size: 1.15rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  word-break: break-all;
+}
+
+.guide-footnote {
+  margin: 0.85rem 0 0;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.guide-footnote code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 0.78rem;
+  background: rgba(38, 33, 29, 0.06);
+  padding: 0.12rem 0.35rem;
+  border-radius: 3px;
+}
+
+/* Comodidades */
+.guide-bullet-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.guide-bullet-grid li {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1rem 1.15rem;
+  background-color: var(--bg-ivory);
+  border-left: 2px solid var(--accent-terracotta);
+}
+
+.guide-bullet-grid strong {
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.guide-bullet-grid span {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Normas */
+.guide-rules-list {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.rule-item h3 {
+  margin: 0 0 0.3rem;
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 500;
+}
+
+.rule-item p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-muted);
+}
+
+/* Dirección */
+.address-highlight {
+  padding: 1.35rem 1.5rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.address-text {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+/* Qué hacer */
+.places-grid {
+  display: grid;
+  gap: 1.15rem;
+  margin-bottom: 1.5rem;
+}
+
+.place-item {
+  padding: 1.15rem 1.25rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.place-tag {
+  display: block;
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-ochre);
+  margin-bottom: 0.3rem;
+}
+
+.place-item h3 {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  font-weight: 500;
+}
+
+.place-item p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* Dónde comer & Compras */
+.dining-group + .dining-group {
+  margin-top: 1.75rem;
+}
+
+.dining-subheading {
+  margin: 0 0 0.75rem;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-terracotta);
+}
+
+.directory-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.directory-list li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.95rem 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.directory-list strong {
+  display: block;
+  font-size: 0.98rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.15rem;
+}
+
+.directory-list span {
+  display: block;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+.mini-call-btn {
+  flex-shrink: 0;
+  padding: 0.45rem 0.9rem;
+  border: 1px solid rgba(38, 33, 29, 0.28);
+  border-radius: var(--radius-sm);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.mini-call-btn:hover {
+  background-color: var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+  color: #ffffff;
+}
+
+/* Emergencias */
+.emergency-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.emergency-btn {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 1.15rem 1.25rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid rgba(184, 83, 52, 0.32);
+  border-radius: var(--radius-sm);
+  transition: background-color 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.emergency-btn span {
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.emergency-btn strong {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--accent-terracotta);
+}
+
+.emergency-btn:hover {
+  background-color: var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+}
+
+.emergency-btn:hover span,
+.emergency-btn:hover strong {
+  color: #ffffff;
+}
+
+.hospital-box {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.hospital-box strong {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 0.15rem;
+}
+
+.hospital-box p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+}
+
+/* Check-out */
+.checkout-banner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.25rem;
+  background-color: var(--bg-charcoal);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-sm);
+}
+
+.checkout-banner span {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: rgba(247, 243, 236, 0.7);
+}
+
+.checkout-banner strong {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 400;
+}
+
+.checkout-checklist {
+  margin: 0 0 1.25rem;
+  padding-left: 1.2rem;
+  display: grid;
+  gap: 0.5rem;
+  font-size: 0.94rem;
+  color: var(--text-primary);
+}
+
+/* Banda de compartir para recepción */
+.reception-share-box {
+  background-color: var(--bg-charcoal);
+  color: var(--text-on-dark);
+  border-radius: var(--radius-md);
+  padding: clamp(1.75rem, 4vw, 2.5rem);
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.reception-share-box h3 {
+  margin: 0 0 0.5rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 3vw, 2.25rem);
+  font-weight: 400;
+}
+
+.reception-share-box p {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--text-on-dark-muted);
+}
+
+.reception-share-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* ==========================================================================
+   Sección de adelanto de la Guía dentro de index.html
+   ========================================================================== */
+
+.guide-teaser {
+  display: grid;
+  gap: clamp(2rem, 5vw, 4rem);
+  align-items: center;
+}
+
+.guide-teaser-preview {
+  background-color: var(--bg-ivory);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: clamp(1.5rem, 3.5vw, 2.25rem);
+}
+
+.guide-teaser-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.85rem;
+  margin-bottom: 1.25rem;
+}
+
+.teaser-chip {
+  padding: 0.95rem 1rem;
+  background-color: var(--bg-linen);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-sm);
+}
+
+.teaser-chip strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.teaser-chip span {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.teaser-caption {
+  margin: 0;
+  font-size: 0.76rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent-ochre);
+}
+
+/* Responsive */
+@media (min-width: 640px) {
+  .guide-icon-grid {
+    grid-template-columns: repeat(5, 1fr);
+  }
+
+  .wifi-box {
+    grid-template-columns: 1fr 1fr auto;
+    align-items: center;
+  }
+
+  .guide-bullet-grid,
+  .guide-rules-list,
+  .places-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .emergency-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 900px) {
+  .reception-share-box {
+    grid-template-columns: 1.25fr auto;
+  }
+
+  .guide-teaser {
+    grid-template-columns: 1fr 1.05fr;
+  }
+}

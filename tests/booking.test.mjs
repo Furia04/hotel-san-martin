@@ -93,3 +93,14 @@ test('buildBookingUrl keeps clean base URL when dates are omitted', () => {
   assert.equal(parsed.searchParams.get('checkin'), null);
   assert.equal(parsed.searchParams.get('checkout'), null);
 });
+
+test('buildGuideShareUrl creates a WhatsApp share link with welcome copy and guide URL', () => {
+  const guideUrl = 'https://furia04.github.io/hotel-san-martin/guia.html';
+  const shareUrl = booking.buildGuideShareUrl(guideUrl, config.name);
+
+  assert.ok(shareUrl.startsWith('https://wa.me/?text='));
+  const decoded = decodeURIComponent(shareUrl);
+  assert.match(decoded, /Hotel San Martín/);
+  assert.match(decoded, /Guía Digital del Huésped/);
+  assert.match(decoded, /https:\/\/furia04\.github\.io\/hotel-san-martin\/guia\.html/);
+});

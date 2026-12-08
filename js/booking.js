@@ -120,6 +120,24 @@
     return url.toString();
   }
 
+  function buildGuideShareMessage(guideUrl, hotelName) {
+    const name = (hotelName || 'Hotel San Martín').trim();
+    const lines = [
+      `¡Hola! Te damos la bienvenida a ${name}.`,
+      'Te compartimos nuestra Guía Digital del Huésped para que tengas siempre a mano el Wi-Fi, horarios de desayuno, recomendaciones de Jáchal, emergencias y datos de check-out:',
+    ];
+    if (guideUrl && String(guideUrl).trim()) {
+      lines.push(String(guideUrl).trim());
+    }
+    lines.push('Cualquier consulta, estamos en recepción las 24 hs.');
+    return lines.join('\n\n');
+  }
+
+  function buildGuideShareUrl(guideUrl, hotelName) {
+    const message = buildGuideShareMessage(guideUrl, hotelName);
+    return `https://wa.me/?text=${encodeURIComponent(message)}`;
+  }
+
   return {
     getTodayISO,
     formatDateAR,
@@ -127,5 +145,7 @@
     buildWhatsAppMessage,
     buildWhatsAppUrl,
     buildBookingUrl,
+    buildGuideShareMessage,
+    buildGuideShareUrl,
   };
 });
